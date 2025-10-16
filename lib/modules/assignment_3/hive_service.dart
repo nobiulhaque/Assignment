@@ -8,11 +8,9 @@ class HiveService {
   bool isFirstTime() {
     return _box.get(_firstTimeKey, defaultValue: true);
   }
-
   void setFirstTimeFalse() {
     _box.put(_firstTimeKey, false);
   }
-
   final String _userBoxName = 'usersBox';
 
   /// Save list of users to Hive

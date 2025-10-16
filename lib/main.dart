@@ -8,7 +8,7 @@ void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await Hive.initFlutter();
 
-  // ✅ Register adapter before using any Hive box
+  // Register adapter before using any Hive box
   if (!Hive.isAdapterRegistered(0)) {
     Hive.registerAdapter(UsersAdapter());
   }
